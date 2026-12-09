@@ -1,0 +1,1 @@
+Put archive.zip (the Kaggle download) in this folder, or onlinefraud.csv if already unzipped.
